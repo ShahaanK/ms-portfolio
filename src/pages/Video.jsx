@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import './Portfolio.css';
 
 // Paste the YouTube video ID here (the part after watch?v= or youtu.be/).
-const VIDEO_ID = '';
+const VIDEO_ID = 'YZX8UcDfdSA';
 
 export default function Video() {
   useEffect(() => {
@@ -14,7 +14,7 @@ export default function Video() {
     <main className="pf pf-page">
       <header className="pf-page-head pf-page-head--center">
         <div className="section-label">Recorded Video Presentation</div>
-        <h1 className="section-title">My Program in Two Minutes</h1>
+        <h1 className="section-title">My Program in Three Minutes</h1>
         <p className="section-desc">
           A short summary of my overall thoughts on the MS in Applied Human-Centered AI and what I learned.
         </p>
