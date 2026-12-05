@@ -1,0 +1,377 @@
+/* IST 782 portfolio pages: Overview, Projects, Video */
+
+.pf-hero {
+  padding: 10rem 2.5rem 5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pf-hero .hero-label {
+  opacity: 1;
+  animation: none;
+}
+
+.pf-title {
+  font-family: var(--serif);
+  font-size: clamp(2.75rem, 6vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.pf-lede {
+  margin-top: 1.75rem;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-width: 680px;
+  font-weight: 300;
+}
+
+.pf-cta {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ── Cards ── */
+.pf-outcomes,
+.pf-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.pf-projects {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.pf-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pf-card--center {
+  text-align: center;
+  align-items: center;
+}
+
+.pf-card h3 {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.pf-card p {
+  color: var(--text-muted);
+  line-height: 1.65;
+  font-size: 0.95rem;
+}
+
+.pf-card-num,
+.pf-course {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pf-course {
+  color: var(--text-muted);
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.pf-official {
+  font-style: italic;
+  color: var(--text) !important;
+}
+
+.pf-card--link {
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.pf-card--link:hover {
+  border-color: rgba(196, 240, 77, 0.25);
+  transform: translateY(-3px);
+}
+
+.pf-card--link .project-link-hint {
+  opacity: 1;
+  transform: none;
+  margin-top: auto;
+}
+
+/* ── Outcome map ── */
+.pf-table-wrap {
+  margin-top: 2.5rem;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.pf-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  min-width: 560px;
+}
+
+.pf-table th,
+.pf-table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.pf-table thead th {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--bg-elevated);
+}
+
+.pf-table thead th:first-child,
+.pf-table tbody th {
+  text-align: left;
+  font-weight: 500;
+}
+
+.pf-table tbody th a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.pf-table tbody th a:hover {
+  color: var(--accent);
+}
+
+.pf-table tbody th span {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.pf-table td {
+  font-size: 1.05rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.pf-table tbody tr:last-child th,
+.pf-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pf-explain {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.75rem 2.5rem;
+}
+
+.pf-explain-item h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.pf-explain-item ul,
+.pf-project ul {
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.pf-explain-item strong,
+.pf-project li strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.pf-track {
+  margin-top: 1.5rem;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.pf-track a,
+.pf-project a:not(.project-multi-link) {
+  color: var(--accent);
+}
+
+.pf-track--center {
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+
+/* ── Project + video pages ── */
+.pf-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 9rem 2.5rem 6rem;
+}
+
+.pf-page-head {
+  margin-bottom: 3rem;
+}
+
+.pf-page-head--center {
+  text-align: center;
+}
+
+.pf-page-head--center .section-desc {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pf-page-head h1 {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+}
+
+.pf-jump {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pf-jump a {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.pf-jump a:hover {
+  color: var(--accent);
+  border-color: rgba(196, 240, 77, 0.3);
+}
+
+/* Long-form text stays left-aligned for readability. */
+.pf-project {
+  padding: 3rem 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 5rem;
+}
+
+.pf-project h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  line-height: 1.15;
+  margin-top: 0.5rem;
+}
+
+.pf-project h3 {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 2rem 0 0.75rem;
+  font-weight: 500;
+}
+
+.pf-project p {
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+.pf-summary {
+  font-size: 1.1rem;
+  color: var(--text) !important;
+  margin-top: 1.5rem;
+}
+
+.pf-facts {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+}
+
+.pf-facts dt {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.pf-facts dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+.pf-links {
+  margin-top: 2rem;
+}
+
+.pf-page-foot {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.pf-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.pf-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.pf-video-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .pf-hero {
+    padding: 7rem 1rem 3.5rem;
+  }
+
+  .pf-page {
+    padding: 6.5rem 1rem 7rem;
+  }
+}

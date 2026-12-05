@@ -1,0 +1,58 @@
+/* ==========================================
+   SPEAKING PAGE
+   ========================================== */
+
+/* ── Header (matches blog header) ── */
+
+.speaking-header {
+  position: relative;
+  padding: 10rem 2.5rem 4rem;
+  overflow: hidden;
+}
+
+.speaking-header-glow {
+  position: absolute;
+  top: -40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(180, 255, 0, 0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.speaking-header-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.speaking-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+/* ── Content area ── */
+
+.speaking-content {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2.5rem 6rem;
+}
+
+.speaking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 768px) {
+  .speaking-header {
+    padding: 8rem 1.5rem 3rem;
+  }
+
+  .speaking-content {
+    padding: 0 1.5rem 4rem;
+  }
+}

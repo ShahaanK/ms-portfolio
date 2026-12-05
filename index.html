@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Restore path after GitHub Pages 404 redirect
+      (function(l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function(s) {
+            return s.replace(/~and~/g, '&');
+          });
+          window.history.replaceState(null, null,
+            l.pathname.slice(0, -1) + decoded[0] +
+            (decoded[1] ? '?' + decoded[1] : '') + l.hash
+          );
+        }
+      }(window.location));
+    </script>
+
+    <title>Shahaan Khan: IST 782 MS Portfolio</title>
+    <meta name="description" content="Shahaan Khan's ePortfolio for the MS in Applied Human-Centered AI at Syracuse University: program learning outcomes, five projects, a video reflection and a reflection essay." />
+    <meta name="author" content="Shahaan Khan" />
+    <link rel="canonical" href="https://shahaank.github.io/ms-portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shahaan Khan: MS Applied Human-Centered AI Portfolio" />
+    <meta property="og:description" content="Program learning outcomes, five projects, a video and a reflection essay from Syracuse University's MS in Applied Human-Centered AI." />
+    <meta property="og:url" content="https://shahaank.github.io/ms-portfolio/" />
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PRCQ77VR3V"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-PRCQ77VR3V');
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <noscript>
+      <p style="font-family:sans-serif;max-width:640px;margin:2rem auto;text-align:center">
+        This portfolio needs JavaScript for navigation. The project write-ups are at
+        <a href="/ms-portfolio/projects/">/ms-portfolio/projects/</a>.
+      </p>
+    </noscript>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

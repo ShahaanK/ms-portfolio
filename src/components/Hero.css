@@ -1,0 +1,181 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8rem 2.5rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg-glow {
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  opacity: 0.15;
+  filter: blur(100px);
+  pointer-events: none;
+  animation: pulseGlow 8s ease-in-out infinite alternate;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 4rem;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  min-width: 0;
+}
+
+.hero-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 0.2s;
+}
+
+.hero-heading {
+  font-family: var(--serif);
+  font-size: clamp(2.75rem, 6.5vw, 6rem);
+  font-weight: 400;
+  line-height: 1.05;
+  max-width: 900px;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 0.4s;
+}
+
+.hero-heading em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.hero-sub {
+  margin-top: 2rem;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  line-height: 1.7;
+  font-weight: 300;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 0.6s;
+}
+
+.hero-cta-row {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 0.8s;
+}
+
+.hero-portrait {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  animation: fadeUp 1s ease forwards 0.5s;
+}
+
+.hero-ascii-art {
+  font-family: var(--mono), 'Courier New', monospace;
+  font-size: 5px;
+  line-height: 1.1;
+  color: var(--accent);
+  white-space: pre;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  opacity: 0.85;
+  text-shadow: 0 0 8px rgba(196, 240, 77, 0.4);
+  transition: opacity 0.4s ease, text-shadow 0.4s ease;
+  max-width: 100%;
+}
+
+.hero-ascii-art:hover {
+  opacity: 1;
+  text-shadow: 0 0 14px rgba(196, 240, 77, 0.65);
+}
+
+.scroll-hint {
+  position: absolute;
+  bottom: 2.5rem;
+  /* Centered with auto margins: the fadeUp animation sets transform, which wiped out translateX(-50%) */
+  left: 0;
+  right: 0;
+  width: max-content;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 1.2s;
+}
+
+.scroll-hint span {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--accent), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@media (max-width: 1100px) {
+  .hero-ascii-art {
+    font-size: 4px;
+  }
+}
+
+@media (max-width: 968px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  /* Stacked hero is taller than the screen, so the hint sat on top of the buttons */
+  .scroll-hint {
+    display: none;
+  }
+
+  .hero-portrait {
+    order: -1;
+    justify-content: flex-start;
+  }
+
+  .hero-ascii-art {
+    font-size: 3.5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 7rem 1.5rem 4rem;
+  }
+
+  .hero-ascii-art {
+    font-size: 3px;
+  }
+}

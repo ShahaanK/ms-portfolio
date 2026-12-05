@@ -1,0 +1,78 @@
+/* ==========================================
+   BLOG LISTING PAGE
+   ========================================== */
+
+.blog-page {
+  min-height: 100vh;
+}
+
+/* ---- HEADER ---- */
+.blog-header {
+  position: relative;
+  padding: 10rem 2.5rem 4rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.blog-header-glow {
+  position: absolute;
+  top: -10%;
+  left: -15%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  opacity: 0.1;
+  filter: blur(80px);
+  pointer-events: none;
+  animation: pulseGlow 8s ease-in-out infinite alternate;
+}
+
+.blog-header-content {
+  position: relative;
+}
+
+.blog-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem) !important;
+}
+
+/* ---- CONTENT AREA ---- */
+.blog-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2.5rem 6rem;
+}
+
+/* ---- POST GRID ---- */
+.blog-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* ---- EMPTY STATE ---- */
+.blog-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.blog-empty p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+  .blog-header {
+    padding: 8rem 1.5rem 3rem;
+  }
+
+  .blog-content {
+    padding: 0 1.5rem 4rem;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}

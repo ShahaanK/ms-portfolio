@@ -1,0 +1,15 @@
+.site-footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  font-family: var(--mono);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding-bottom: calc(2rem + 70px + env(safe-area-inset-bottom, 0px));
+  }
+}
